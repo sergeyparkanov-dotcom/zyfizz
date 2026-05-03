@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <link rel="icon" type="image/png" href="img/logotip.png">
+    <title>ZYfizz — освежающий лимонад</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+
+
+<div class="container">
+    <!-- ========== ШАПКА ========== -->
+    <header class="header">
+        <div class="logo-center">
+            <img src="img/logotip.png" alt="ZYfizz" class="logo-img" onerror="this.src='img/logotip2.png'">
+        </div>
+        <nav class="nav">
+            <a href="#about">О НАС</a>
+            <a href="#assortment">АССОРТИМЕНТ</a>
+            <a href="#contacts">ЗАКАЗАТЬ</a>
+            <a href="#contacts">КОНТАКТЫ</a>
+        </nav>
+    </header>
+
+    <!-- ========== ГЛАВНЫЙ БАННЕР (БЕЗ ЗАТЕМНЕНИЯ, как фото 1) ========== -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="img/kartinka1.png" alt="Лимонад" class="hero-bg-img" onerror="this.src='img/kartinka2.png'">
+            <div class="hero-content-overlay">
+                <div class="hero-text">
+                    <h1 class="hero-title"></h1>
+                    <p class="hero-subtitle">Яркий лимонад для яркой жизни</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-outline">Подробнее</a>
+                    <a href="#contacts" class="btn btn-outline">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== СЕКЦИЯ "О НАС" ========== -->
+    <section id="about" class="about-section">
+        <h2 class="section-title"># О НАС</h2>
+        <p class="about-sub">ZYfizz - освежающий лимонад для тех, кто выбирает вкус без компромиссов.</p>
+        <p class="about-desc">Натуральные ингредиенты, минимум сахара, максимум удовольствия.</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🍋</div>
+                <h3>Витяжным</h3>
+                <p>Включает в себя антиоксиданты, витамины и минералы.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💚</div>
+                <h3>Забота о себе</h3>
+                <p>Совместимость с другими напитками.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Нарушительно</h3>
+                <p>Отменяющий контракт с одним из компонентов.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== СЕКЦИЯ "АССОРТИМЕНТ" ========== -->
+    <section id="assortment" class="assort-section">
+        <h2 class="section-title"># АССОРТИМЕНТ</h2>
+        <div class="products-row">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="img/fresh banka.png" alt="Fresh" onerror="this.src='img/fresh_banka.png'">
+                </div>
+                <h3>Fresh</h3>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="img/cosmic banka.png" alt="Cosmic" onerror="this.src='img/cosmic_banka.png'">
+                </div>
+                <h3>Cosmic</h3>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="img/solar banka.png" alt="Solar" onerror="this.src='img/solar_banka.png'">
+                </div>
+                <h3>Solar</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== БАННЕР С КОНТАКТАМИ (фото 2 - большой, прозрачные кнопки, форма внутри) ========== -->
+    <section id="contacts" class="contacts-banner-section">
+        <div class="contacts-banner-bg">
+            <img src="img/kartinka2.png" alt="Свежесть" class="contacts-banner-img" onerror="this.src='img/kartinka1.png'">
+            <div class="contacts-banner-overlay">
+                <div class="contacts-left">
+                    <h2>ВЫБИРАЙ <span>ZYfizz</span></h2>
+                    <p>Заряжайся свежестью и хорошим настроением каждый день!</p>
+                </div>
+                <div class="contacts-right">
+                    <div class="contact-form-inline">
+                        <h3>Свяжитесь с нами</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Имя" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="E-mail" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="comment" rows="3" placeholder="Комментарий" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-transparent">Отправить</button>
+                        </form>
+                        <div id="formMessage" class="form-message"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ФУТЕР ========== -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="#">ТНКС</a>
+            <a href="#">АССОРТИРУЕТ</a>
+            <a href="#">ЗАКАЗАТЬ</a>
+            <a href="#">КОНТАКТЫ</a>
+        </div>
+        <div class="social-icons">
+            <a href="#"><img src="img/logotiptg.png" alt="Telegram" onerror="this.style.display='none'"></a>
+            <a href="#"><img src="img/logotipvk.png" alt="VK" onerror="this.style.display='none'"></a>
+        </div>
+        <div class="copyright">
+            © 2025 ZYfizz — натуральная свежесть каждый день.
+        </div>
+    </footer>
+</div>
+
+<script src="JSjava.js"></script>
+</body>
+</html>
